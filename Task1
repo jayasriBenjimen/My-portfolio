@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h1>Hello</h1>
+</body>
+</html>
+
+<!---
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+
+
+
+    <title>My Profile Page</title>
+
+</head>
+
+
+
+<body>
+
+    <header> 
+
+
+
+    <h1>This is  Jayasri  Benjimen </h1>
+
+
+
+    <p>
+
+        I am an aspiring animator and web developer.
+
+    </p>
+
+    </header>
+
+
+
+    <section class="about">
+
+
+
+    <img src="C:\Users\Jayasri\Downloads\my pic.jpeg" alt="Profile Picture">
+
+
+
+    <div>
+
+
+
+    <h2> About Me...</h2>
+
+
+
+
+
+
+
+    <p> 
+
+        Hello! Iam jayasri Benjimen, Iam a B.Tech AI Student who loves animations, cartoons and also kpop groups.
+
+        My dream is to create a cartoons.
+
+    </p>
+
+    </div>
+
+    </section>
+
+
+
+    <selection class="skills">
+
+        <h2> Skills & Interests </h2>
+
+        <ul>
+
+            <li> HTML & CSS</li>
+
+            <li> Javascript Basics</li>
+
+            <li> C#, c, Python, Java</li>
+
+            <li> create a game using unity hub</li>
+
+            <li> </li>
+
+        </ul>
+
+    </selection>
+
+
+
+
+
+    <selection class="portfolio">
+
+        <h2> Projects </h2>
+
+        <div class="project-card">
+
+            <h3> Touchless Toll Gate System </h3>
+
+            <p> 
+
+                Built using Arduino uno, altrasonic sensor, and servo motor for automation toll gate operation.
+
+            </p>
+
+        </div>
+
+
+
+        <div class="project-card">
+
+            <h3> Smart Fire fighting System</h3>
+
+            <p> 
+
+                Built using Arduino uno, IR sensor, Servo motor for reducing fire accidents.
+
+            </p>
+
+        </div>
+
+    </selection>
+
+
+
+
+
+</body>
+
+</html>
+
+---->
